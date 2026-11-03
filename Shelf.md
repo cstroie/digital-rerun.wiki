@@ -11,6 +11,7 @@ The SHELF tab is the disk collection. INSERT puts a fresh copy into a drive: flo
 | Zork I, II, III | the Infocom trilogy (MIT licence) and the Vezza interpreter | `PLAY` (or `VEZZA ZORK2.Z3`) |
 | Colossal Cave, Moonglow, Cat's Eye, The Fantasy Dimension, Submarine Sabotage | five freeware Z3 adventures, one disk each | `PLAY` |
 | Curses, Aisle, 9:05, Photopia, Shade, Spider and Web, Suveh Nux | seven freeware Z5 games from the IF Archive, one disk each | `PLAY` |
+| Z80-μLM | HarryR's tiny language model: 2-bit weights and 16-bit integer maths in a 40K `.COM`. `CHAT` answers a short line; `GUESS` is 20 questions answered YES, NO or MAYBE (MIT or Apache-2.0) | `CHAT`, then `hello`; or `PLAY` |
 | Forth-83 (F83) | Laxen and Perry's Forth-83 (public domain), on a 400K disk with the kernel, extension and utility sources | `F83`, then `2 3 + .` |
 | BBC BASIC (Z80) | R.T. Russell's BASIC (zlib licence), with MANDEL, PRIMES, GUESS and BANNER | `BBCBASIC`, `LOAD "PRIMES"`, `RUN` |
 | BDS C 1.60 | the first C compiler for CP/M (public domain) | `CC HELLO`, `CLINK HELLO`, `HELLO` |
