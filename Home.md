@@ -1,38 +1,24 @@
-Welcome to the DigitalRerun wiki! This documentation is organized to help you get the most out of DigitalRerun, from basic setup to advanced features.
+# DigitalRerun wiki
+
+DigitalRerun is a complete CP/M computer in your browser: a Z80 with 64K, 8" drives, a VT100 console and a dot matrix printer. CP/M 2.2 boots by default; CP/M 3 boots from the shelf.
+
+**[Boot it now](https://cstroie.github.io/digital-rerun/)** · [Source](https://github.com/cstroie/digital-rerun)
 
 ![DigitalRerun after boot](https://raw.githubusercontent.com/cstroie/digital-rerun/main/docs/main.png)
 
-
-The DigitalRerun wiki contains comprehensive guides, tutorials, and reference materials for using DigitalRerun - the complete CP/M 2.2 computer running in your browser.
-
-## Revision History
-
-- **Created**: 2025-07-02
-- **Last Updated**: 2025-07-02
-- **Version**: 1.0
-- **Status**: Active
-
-## Credits
-
-- **Documentation Team**: DigitalRerun Contributors
-- **Technical Review**: DigitalRerun Development Team
-- **Maintenance**: Costin Stroie
-
-This wiki is continuously updated with new features and improvements. Please report any issues or missing information to the development team.
-
 ## Pages
-- [[Getting Started|Getting-Started]]
-- [[User Guides|User-Guides]]
-- [[Interface and App|Interface-and-App]]
-- [[Console|Console]]
-- [[Drives and Files|Drives-and-Files]]
-- [[Shelf|Shelf]]
-- [[Printer|Printer]]
-- [[Snapshots|Snapshots]]
-- [[Debugger|Debugger]]
-- [[Changing the System|Changing-the-System]]
-- [[Technical Specifications|Technical-Specifications]]
-- [[Development|Development]]
-- [[Troubleshooting|Troubleshooting]]
-- [[Appendix|Appendix]]
-- [[Quick Reference|Quick-Reference]]
+
+**Using it**
+- [[Getting Started|Getting-Started]]: the first five minutes
+- [[User Guides|User-Guides]]: keys, CP/M 3, speed and lights
+- [[The interface and the app|Interface-and-App]]: panels, paper, phone, install, offline
+- [[Drives and Files|Drives-and-Files]] and [[the Shelf|Shelf]]: disks, files, software
+- [[Console]], [[Printer]], [[Snapshots]], [[Debugger]]
+
+**Going deeper**
+- [[Changing the System|Changing-the-System]]: rebuild the BIOS inside CP/M
+- [[Technical Specifications|Technical-Specifications]]: CPU, memory, formats, I/O ports
+- [[Development]]: the source tree, tools and tests
+
+**Help**
+- [[Troubleshooting]], [[Quick Reference|Quick-Reference]], [[Appendix]]

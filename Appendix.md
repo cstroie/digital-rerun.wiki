@@ -1,27 +1,15 @@
 # Appendix
 
-### Command Reference
+## Control keys
 
-**Essential CP/M Commands**:
-```
-DIR                 List files on current drive
-STAT B:             Show disk status for drive B:
-PIP A:*.COM B:      Copy all .COM files from A: to B:
-A>                  Prompt shows current drive (A:)
-D>                  Switch to drive D:
-PLAY                Start game on current disk
-SAVE name.ext       Save current state to file
-RESTORE name.ext    Restore saved state from file
-```
+- `^C`: warm start (the **^C** button on a phone)
+- `^S`: pause the output
+- `^P`: echo the console to the printer
+- `^X`: cancel the line
 
-**Control Sequences**:
-- `^C`: Warm start (reset)
-- `^S`: Pause execution
-- `^P`: Printer echo
-- `^X`: Cancel line entry
-- `Tab`: Switch terminal type
+For the CP/M commands, see the [[Quick Reference|Quick-Reference]]; for the terminals' escape sequences, [[Console]]; for the printer's, [[Printer]].
 
-### Screen Layout
+## Screen layout
 
 **Desktop.** The console is on the left. On the right are the status lights, the speed and control buttons, and the tabs (DRIVES, SHELF, PRINTER, SETUP, DEBUG) with the panel of the selected tab below them.
 
