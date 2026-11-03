@@ -23,65 +23,14 @@ RESTORE name.ext    Restore saved state from file
 
 ### Screen Layout
 
-Desktop View:
-```
-┌─────────────────────────────────────────────────────────────┐
-│ DigitalRerun                                                │
-│ ┌─────────────────────┐ ┌──────────────────────────────┐ │
-│ │       Machine       │ │        Front Strip         │ │
-│ │                     │ │   (lights, speed, clock)    │ │
-│ │   ┌─────────────┐  │ │   ┌──────────────┐           │ │
-│ │   │   screen   │  │ │    │   controls  │           │ │
-│ │   │            │  │ │    │              │           │ │
-│ │   │  CRT area  │  │ │    │   buttons    │           │ │
-│ │   │            │  │ │    │              │           │ │
-│ │   └─────────────┘  │ │    ┌──────────────┐           │ │
-│ │                     │ │    │    tabs     │           │ │
-│ │                     │ │    │  (DRIVES,   │           │ │
-│ │                     │ │    │  SHELF,    │           │ │
-│ │                     │ │    │  PRINTER, │           │ │
-│ │                     │ │    │  SETUP,   │           │ │
-│ │                     │ │    │  DEBUG)   │           │ │
-│ │                     │ │    └──────────────┘           │ │
-│ └─────────────────────┘ └──────────────────────────────┘ │
-│                                                         │
-│ Bottom strip: Panels change based on selected tab        │
-└─────────────────────────────────────────────────────────────┘
-```
+**Desktop.** The console is on the left. On the right are the status lights, the speed and control buttons, and the tabs (DRIVES, SHELF, PRINTER, SETUP, DEBUG) with the panel of the selected tab below them.
 
-Mobile View:
-```
-┌─────────────────────────────────────────────────────────────┐
-│ DigitalRerun                                                │
-│                                                             │
-│   ┌─────────────────────┐                                   │
-│   │        CRT          │                                   │
-│   │     (80x24)         │                                   │
-│   │                    │                                   │
-│   │                    │                                   │
-│   │                    │                                   │
-│   └─────────────────────┘                                   │
-│                                                             │
-│   Key Row: Ctrl, ESC, TAB, Arrows, ^C                      │
-│   ┌──┬──┬──┬──┬──┬──┬──┬──┬──┬──┐                           │
-│   │Ctrl│ESC │TAB │ ← │ ↑ │ ↓ │ → │^C                       │
-│   └──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘                           │
-│                                                             │
-│   Panels: DRIVES, SHELF, PRINTER, PAPER, SETUP, DEBUG       │
-│   ┌─────────────┐ ┌─────────────┐ ┌─────────────┐           │
-│   │   DRIVES    │ │   SHELF     │ │  PRINTER    │           │
-│   │ (scrolls)  │ │ (scrolls)  │ │ (scrolls)  │           │
-│   └─────────────┘ └─────────────┘ └─────────────┘           │
-│                                                             │
-│   Paper Tray (PAPER tab): Printed sheet preview             │
-│   ┌─────────────────────────────────────────────────────┐ │
-│   │                   Paper Preview                     │ │
-│   │                                                     │ │
-│   │  ┌─────────────┐ ┌─────────────┐ ┌─────────────┐       │ │
-│   │  │   Sheet    │ │   Form     │ │  Controls  │       │ │
-│   │  │   (lines) │ │  Feed     │ │  (PNG,     │       │ │
-│   │  │           │ │  Tear      │ │  PRINT)   │       │ │
-│   │  └─────────────┘ └─────────────┘ └─────────────┘       │ │
-│   └─────────────────────────────────────────────────────┘ │
-└─────────────────────────────────────────────────────────────┘
-```
+![The desktop layout](https://raw.githubusercontent.com/cstroie/digital-rerun/main/docs/main.png)
+
+**Phone.** Everything stacks in one column: the console, a row of the keys a phone keyboard lacks (CTRL, ESC, TAB, the arrows, ^C), the status lights and buttons, then the tabs and the selected panel.
+
+![The phone layout](https://raw.githubusercontent.com/cstroie/digital-rerun/main/docs/mobile.png)
+
+**Paper.** The PAPER button (or tab) opens the printed sheets, with FF, TEAR OFF, PNG and PRINT.
+
+![The paper view](https://raw.githubusercontent.com/cstroie/digital-rerun/main/docs/paper.png)

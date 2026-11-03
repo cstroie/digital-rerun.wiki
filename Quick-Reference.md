@@ -44,7 +44,7 @@ TEAR OFF           Start new sheet
 ### System Information
 
 **Version**: DigitalRerun 1.27.2
-**CP/M**: 2.2 (original 1979)
+**CP/M**: 2.2 (original 1979, the default) and CP/M 3 / CP/M Plus (non-banked, about 53K for programs, from the shelf)
 **CPU**: Z80
 **Memory**: 64K RAM
 **Drives**: A, B, C, D (8"), I (4MB hard disk)

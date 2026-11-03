@@ -27,7 +27,8 @@ This section covers the basics of DigitalRerun and how to start using it immedia
 
 ### Key Features
 
-- **CP/M 2.2 System**: Original 1979 CP/M running byte-for-byte in your browser
+- **CP/M 2.2 System**: Original 1979 CP/M running byte-for-byte in your browser; boots by default
+- **CP/M 3 (CP/M Plus)**: Digital Research's own CP/M 3 as a bootable disk on the shelf (see [[Using CP/M 3|User-Guides]])
 - **Z80 CPU**: At 2, 4, or 8 MHz (as fast as your browser allows)
 - **64K RAM**: Full CP/M memory space
 - **Multiple Drives**: 8" floppies (A:, B:, C:, D:) and 4MB hard disk (I:)

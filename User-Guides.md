@@ -62,6 +62,19 @@ DigitalRerun supports three different terminals, each with unique behaviors:
 - **SAVE** button: Download disk images
 - **SYS** button: Write system tracks to disk
 
+#### Using CP/M 3
+
+CP/M 2.2 boots by default. CP/M 3 (CP/M Plus) is a bootable disk on the shelf:
+
+1. Open the **SHELF** tab and choose the drive **A:** in the *Floppies go into* box.
+2. Click **INSERT IN A:** on the *CP/M 3* disk.
+3. Press `^C` at the prompt (or click **RESET**). The loader starts and reads `CPM3.SYS`.
+
+You get CP/M 3's own commands (`DIR`, `PIP`, `SHOW`, `SET`, `DEVICE`, `HELP`, `ED`, `DATE`), the same drives (A: to D: and I:) and about 53K for programs. `DATE` shows the host's clock. 
+![CP/M 3 booted from the shelf](https://raw.githubusercontent.com/cstroie/digital-rerun/main/docs/cpm3.png)
+
+To go back to CP/M 2.2, insert the *CP/M 2.2* disk in A: and press RESET. More in [docs/cpm3.md](https://github.com/cstroie/digital-rerun/blob/main/docs/cpm3.md).
+
 #### Working with the Shelf
 
 ![The SHELF tab](https://raw.githubusercontent.com/cstroie/digital-rerun/main/docs/shelf.png)
